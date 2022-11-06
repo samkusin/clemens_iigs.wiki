@@ -3,7 +3,7 @@
 ## Summary
 
 ### Sections
-#### [[Getting Started|The-Clemens-Apple-IIgs-Emulator]]
+#### [[Getting Started|Getting-Started]]
 
 ### Hello
 The Clemens Apple IIgs project's goal is to provide a solid and feature-rich application and firmware debugger for IIgs enthuisasts.  
