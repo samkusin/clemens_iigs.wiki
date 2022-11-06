@@ -4,6 +4,7 @@
 
 ### Sections
 #### [[Getting Started|Getting-Started]]
+#### [[History|History]]
 
 ### Hello
 The Clemens Apple IIgs project's goal is to provide a solid and feature-rich application and firmware debugger for IIgs enthuisasts.  
