@@ -1,4 +1,4 @@
-## History
+## Releases
 
 ### [Release Version 0.4](https://github.com/samkusin/clemens_iigs/releases/tag/v0.4)
 ![Defender of the Crown](https://samirsinha.com/images/dotc-title.gif)
