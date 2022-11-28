@@ -16,5 +16,5 @@ This release will implement some remaining critical features.  The C based emula
 * ROM 01
 * User friendly emulator frontend GUI mode
 * SCC (Serial)
+* Fast 5.25 and 3.5 disk access modes (when motor on, do not rate limit emulation at the desired apparent Mhz)
 * Test coverage for 65816 instructions
-* Some more debugger features TBD
