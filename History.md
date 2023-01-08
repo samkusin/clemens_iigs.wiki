@@ -1,5 +1,8 @@
 ## Releases
 
+### [Release Version 0.5](https://github.com/samkusin/clemens_iigs/releases/tag/v0.5)
+![Zany Golf](https://samirsinha.com/images/zany_small.gif)
+
 ### [Release Version 0.4](https://github.com/samkusin/clemens_iigs/releases/tag/v0.4)
 ![Defender of the Crown](https://samirsinha.com/images/dotc-title.gif)
 
