@@ -23,8 +23,6 @@ Below are steps required to port the `Clemens IIGS` host application.
 
 * Add a build configuration entry [CMakeLists.txt](https://github.com/samkusin/clemens_iigs/blob/main/host/CMakeLists.txt)
 
-* Add a build configuration entry [CMakeLists.txt](https://github.com/samkusin/clemens_iigs/blob/main/host/CMakeLists.txt)
-
 Note the below section.  If the platform requires a new rendering backend, add the appropriate definition and library references in the `CMakeLists.txt` section below.
 
 ```
